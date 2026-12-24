@@ -1,0 +1,8 @@
+name: TopMoney
+version: '1.0'
+main: me.skysmp.topmoney.TopMoney
+api-version: '1.21'
+depend: [Vault]
+commands:
+  topmoney:
+    description: Show the richest players
