@@ -4,6 +4,5 @@ main: me.skysmp.topmoney.TopMoney
 api-version: '1.21'
 softdepend: [Vault, Essentials]
 commands:
-  lederbord:
+  stats:
     description: Open the leaderboards
-    aliases: [leaderboard, lb, topmoney]
