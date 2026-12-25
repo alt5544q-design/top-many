@@ -2,7 +2,8 @@ name: TopMoney
 version: '1.0'
 main: me.skysmp.topmoney.TopMoney
 api-version: '1.21'
-depend: [Vault]
+softdepend: [Vault, Essentials]
 commands:
-  topmoney:
-    description: Show the richest players
+  lederbord:
+    description: Open the leaderboards
+    aliases: [leaderboard, lb, topmoney]
